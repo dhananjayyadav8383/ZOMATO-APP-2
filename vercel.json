@@ -1,0 +1,11 @@
+{
+  "installCommand": "cd Zamato/project && npm install",
+  "buildCommand": "cd Zamato/project && npm run build",
+  "outputDirectory": "Zamato/project/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
